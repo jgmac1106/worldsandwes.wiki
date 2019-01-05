@@ -1,0 +1,1 @@
+https://quickthoughts.jgregorymcverry.com/2019/01/04/utopiah-gabrieljbaker-we-updated-the-readme-file
